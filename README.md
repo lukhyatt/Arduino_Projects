@@ -1,8 +1,8 @@
 Welcome to my Arduino projects!
 
-these files are a collection of various scripts I've written over time for my Phyiscal computing class and on my own.
+these files are a collection of various scripts I've written over time for my Phyiscal Computing class and on my own.
 
-Most of these are pretty basic but involve using conscepts and technologies such as:
+Most of these are pretty basic but involve using concepts and technologies such as:
 
 Pulse Width Modulation,
 Circuits and LED's,
